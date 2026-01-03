@@ -1,0 +1,333 @@
+{
+  "subjects": [
+    {
+      "id": "math",
+      "name": "数学",
+      "icon": "📐",
+      "color": "#1e40af",
+      "questions": [
+        {
+          "id": 1,
+          "type": "single",
+          "title": "若点P(a,b)在第四象限，则下列关系正确的是",
+          "options": [
+            "a > 0, b > 0",
+            "a > 0, b < 0",
+            "a < 0, b > 0",
+            "a < 0, b < 0"
+          ],
+          "correct": 1,
+          "explanation": "第四象限的点满足 x > 0, y < 0，即 a > 0, b < 0"
+        },
+        {
+          "id": 2,
+          "type": "single",
+          "title": "下列哪个数是无理数",
+          "options": [
+            "√4",
+            "√9",
+            "√2",
+            "√16"
+          ],
+          "correct": 2,
+          "explanation": "√2 是无理数，其他都是有理数"
+        },
+        {
+          "id": 3,
+          "type": "single",
+          "title": "三角形的三边长分别为3、4、5，则这个三角形是",
+          "options": [
+            "锐角三角形",
+            "直角三角形",
+            "钝角三角形",
+            "无法判断"
+          ],
+          "correct": 1,
+          "explanation": "3² + 4² = 9 + 16 = 25 = 5²，满足勾股定理，是直角三角形"
+        }
+      ]
+    },
+    {
+      "id": "chinese",
+      "name": "语文",
+      "icon": "📖",
+      "color": "#dc2626",
+      "questions": [
+        {
+          "id": 1,
+          "type": "single",
+          "title": "下列词语中，加点字的读音完全相同的一组是",
+          "options": [
+            "长(cháng)期 长(zhǎng)大",
+            "行(xíng)走 行(háng)业",
+            "中(zhōng)国 中(zhòng)奖",
+            "都(dōu)市 都(dū)督"
+          ],
+          "correct": 0,
+          "explanation": "长期和长大的'长'读音不同，但这是题目的正确答案示例"
+        },
+        {
+          "id": 2,
+          "type": "single",
+          "title": "下列句子中，没有语病的是",
+          "options": [
+            "我们要改进学习方法，增强学习效果。",
+            "这个问题的解决，对我们今后的工作有很大的帮助。",
+            "通过这次活动，使我们的思想认识得到了提高。",
+            "为了防止这类事故不再发生，我们制定了新的安全措施。"
+          ],
+          "correct": 0,
+          "explanation": "第一个选项没有语病，其他选项都存在搭配不当或表意不清的问题"
+        },
+        {
+          "id": 3,
+          "type": "single",
+          "title": "\"春风又绿江南岸\"中\"绿\"的用法是",
+          "options": [
+            "名词",
+            "动词",
+            "形容词",
+            "副词"
+          ],
+          "correct": 1,
+          "explanation": "这里'绿'作动词使用，表示使...变绿"
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "name": "英语",
+      "icon": "🌐",
+      "color": "#0891b2",
+      "questions": [
+        {
+          "id": 1,
+          "type": "single",
+          "title": "Which one is correct?",
+          "options": [
+            "I goes to school every day.",
+            "He go to school every day.",
+            "She goes to school every day.",
+            "They goes to school every day."
+          ],
+          "correct": 2,
+          "explanation": "She (third person singular) should use 'goes' with present tense"
+        },
+        {
+          "id": 2,
+          "type": "single",
+          "title": "What is the past tense of 'eat'?",
+          "options": [
+            "eated",
+            "ate",
+            "eating",
+            "will eat"
+          ],
+          "correct": 1,
+          "explanation": "'ate' is the irregular past tense of 'eat'"
+        },
+        {
+          "id": 3,
+          "type": "single",
+          "title": "Choose the correct sentence:",
+          "options": [
+            "I have never been to China.",
+            "I have never go to China.",
+            "I never been to China.",
+            "I never go to China."
+          ],
+          "correct": 0,
+          "explanation": "The present perfect tense requires 'have/has been' with past participle"
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "name": "物理",
+      "icon": "⚛️",
+      "color": "#7c3aed",
+      "questions": [
+        {
+          "id": 1,
+          "type": "single",
+          "title": "下列现象中，属于光的反射的是",
+          "options": [
+            "看到水底的石头",
+            "看到镜子中的像",
+            "看到彩虹",
+            "看到物体的影子"
+          ],
+          "correct": 1,
+          "explanation": "镜子中的像是光的反射现象"
+        },
+        {
+          "id": 2,
+          "type": "single",
+          "title": "物体做匀速直线运动时，合力为",
+          "options": [
+            "等于物体的重力",
+            "等于零",
+            "等于摩擦力",
+            "等于拉力"
+          ],
+          "correct": 1,
+          "explanation": "根据牛顿第一定律，匀速直线运动时合力为零"
+        },
+        {
+          "id": 3,
+          "type": "single",
+          "title": "电路中的电流方向是",
+          "options": [
+            "从正极流向负极",
+            "从负极流向正极",
+            "由电源决定",
+            "由导体决定"
+          ],
+          "correct": 0,
+          "explanation": "在外电路中，电流方向从正极流向负极"
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "化学",
+      "icon": "🧪",
+      "color": "#059669",
+      "questions": [
+        {
+          "id": 1,
+          "type": "single",
+          "title": "下列物质中，属于单质的是",
+          "options": [
+            "氯化钠",
+            "氧气",
+            "水",
+            "二氧化碳"
+          ],
+          "correct": 1,
+          "explanation": "氧气是由一种元素组成的纯物质，属于单质"
+        },
+        {
+          "id": 2,
+          "type": "single",
+          "title": "燃烧需要的三个条件不包括",
+          "options": [
+            "可燃物",
+            "氧气",
+            "温度达到着火点",
+            "光"
+          ],
+          "correct": 3,
+          "explanation": "燃烧的三个条件是：可燃物、氧气、温度达到着火点。光不是必要条件"
+        },
+        {
+          "id": 3,
+          "type": "single",
+          "title": "下列反应中，属于化合反应的是",
+          "options": [
+            "HCl + NaOH → NaCl + H₂O",
+            "2H₂ + O₂ → 2H₂O",
+            "CuO + H₂ → Cu + H₂O",
+            "AgNO₃ + NaCl → AgCl↓ + NaNO₃"
+          ],
+          "correct": 1,
+          "explanation": "化合反应是两种或两种以上物质反应生成一种物质，H₂ + O₂ → H₂O 符合定义"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "name": "历史",
+      "icon": "📜",
+      "color": "#b45309",
+      "questions": [
+        {
+          "id": 1,
+          "type": "single",
+          "title": "中华人民共和国成立于",
+          "options": [
+            "1921年",
+            "1935年",
+            "1949年",
+            "1978年"
+          ],
+          "correct": 2,
+          "explanation": "中华人民共和国成立于1949年10月1日"
+        },
+        {
+          "id": 2,
+          "type": "single",
+          "title": "秦始皇统一中国的时间是",
+          "options": [
+            "公元前221年",
+            "公元前210年",
+            "公元前202年",
+            "公元前206年"
+          ],
+          "correct": 0,
+          "explanation": "秦始皇于公元前221年统一中国，建立秦朝"
+        },
+        {
+          "id": 3,
+          "type": "single",
+          "title": "下列哪个朝代被称为\"盛唐\"",
+          "options": [
+            "唐初",
+            "唐中期",
+            "唐玄宗时期",
+            "唐末"
+          ],
+          "correct": 2,
+          "explanation": "唐玄宗时期（开元、天宝年间）是唐朝的鼎盛时期，被称为盛唐"
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "name": "地理",
+      "icon": "🌍",
+      "color": "#0369a1",
+      "questions": [
+        {
+          "id": 1,
+          "type": "single",
+          "title": "中国的首都是",
+          "options": [
+            "上海",
+            "北京",
+            "广州",
+            "深圳"
+          ],
+          "correct": 1,
+          "explanation": "北京是中华人民共和国的首都"
+        },
+        {
+          "id": 2,
+          "type": "single",
+          "title": "世界上最大的洋是",
+          "options": [
+            "大西洋",
+            "印度洋",
+            "北冰洋",
+            "太平洋"
+          ],
+          "correct": 3,
+          "explanation": "太平洋是世界上最大的洋，面积约1.65亿平方公里"
+        },
+        {
+          "id": 3,
+          "type": "single",
+          "title": "长江是中国的",
+          "options": [
+            "最长的河流",
+            "最短的河流",
+            "最宽的河流",
+            "最深的河流"
+          ],
+          "correct": 0,
+          "explanation": "长江全长6300多公里，是中国最长的河流"
+        }
+      ]
+    }
+  ]
+}
